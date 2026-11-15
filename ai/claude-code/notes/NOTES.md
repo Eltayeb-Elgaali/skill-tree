@@ -32,6 +32,29 @@
 - [Keybindings, Themes, and the Terminal](./Custom-keybindings-in-keybindings.json.md)
 - [Status Line](./the-status-line.md)
 - [Running Agents on Repeat](./recurring-agent-runs-shell-loops-cron.md)
+- [Subagents](./subagents.md)
+- [Background agent operation](./background-agent-operation.md)
+- [Worktrees and worktree fleets](./worktrees-and-worktree-fleets.md)
+- [Enforcing rules with PreToolUse hooks](./enforcing-rules-with-PreToolUse-hooks.md)
+- [Hooks as guardrails](./hooks-as-guardrails.md)
+- [Settings.JSON in depth](./settings.json-in-depth.md)
+- [MCP basics](./MCP-basics.md)
+- [A real MCP server workflow](./a-real-MCP-server-workflow.md)
+- [MCP beyond stdio](./MCP-beyond-stdio.md)
+- [Headless mode and JSON output](./headless-mode-and-json-output.md)
+- [Headless streaming and structured output](./headless-streaming-and-structured-output.md)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

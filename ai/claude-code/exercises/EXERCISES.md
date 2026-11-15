@@ -31,6 +31,30 @@
 - [Challenge: Launch Kit](./foundations-challenge-stand-up-project-end-t-end.md)
 - [Configure status line vim mode and keybinding](./configure-status-line-vim-mode-and-keybinding.md)
 - [Nightly Hygiene Job (cron + headless Claude)](./schedule-a-nightly-hygiene-run.md)
+- [Background Run with a File Contract](./task-run-a-task-in-the-background-and-collect-its-artifacts.md)
+- [Run a two task fleet](./run-a-two-task-fleet.md)
+- [build a write-audit hook](./build-a-write-audit-hook.md)
+- [Block writes to a protected file](./block-writes-to-a-protected-file.md)
+- [Block secret exfiltration](./block-secret-exfiltration.md)
+- [Write a project settings file](./write-a-project-settings-file-2.md)
+- [Report on seeded records through MCP](./report-on-seeded-records-through-MCP.md)
+- [Register scoped servers and prove precedence](./register-scoped-servers-and-prove-precedence.md)
+- [Script a headless run](./script-a-headless-run.md)
+- [Build a streaming gate that fails closed](./build-a-streaming-gate-that-fails-closed.md)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
