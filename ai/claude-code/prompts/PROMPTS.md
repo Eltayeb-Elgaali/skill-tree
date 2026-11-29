@@ -21,4 +21,7 @@ Prompt examples collected while learning Claude Code, grouped by the kind of tas
 | [Variable](./variable.md) | Variable |
 | [jq](./jq.md) | jq |
 | [REA](./REA.md) | REA |
-| [Build](./build.md) | REA |
+| [Build](./build.md) | Build |
+| [List directory contents](./list-dir-contents.md) | List |
+| [Claude ai](./claude-ai.md) | Claude ai |
+

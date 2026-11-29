@@ -1,4 +1,4 @@
-# Claude Code commands
+# Claude Code Exercises
 
 - [Give Claude a project memory](./memory.md)
 - [Write a permissions allowlist](./permissions-allowlist.md)
@@ -12,7 +12,7 @@
 - [Add a `PostToolUse` Hook](./add-a-PostToolUse-hook.md)
 - [Write a Project Settings File](./write-a-project-settings-file.md)
 - [Wrap Claude in a script](./wrap-claude-in-script.md)
-- [Run your first agent task](./run-your-first-agent-task.md)
+- [MASTERY - Run your first agent task](./run-your-first-agent-task.md)
 - [Map a Seeded Repo into a Notes File](./map-a-seeded-repo-into-a-noted-file.md)
 - [Capture a Diagnostic Baseline](./capture-a-diagnostic-baseline.md)
 - [Fix a Broken File with the Agent](./fix-broken-file-with-the-agent.md)
@@ -41,6 +41,28 @@
 - [Register scoped servers and prove precedence](./register-scoped-servers-and-prove-precedence.md)
 - [Script a headless run](./script-a-headless-run.md)
 - [Build a streaming gate that fails closed](./build-a-streaming-gate-that-fails-closed.md)
+- [Build an audited headless pipeline](./build-an-audited-headless-pipeline.md)
+- [Refactor with Claude Code and keep the instructions portable](./refactor-with-Claude-code-and-keep-the-instructions-portable.md)
+- [Measure two models and write the rubric](./measure-two-models-and-write-the-rubric.md)
+- [Produce an onboarding document for a seeded repo](./produce-an-onboarding-document-for-a-seeded-repo.md)
+- [Write tests for an untested module](./write-tests-for-an-untested-module.md)
+- [Find and fix the log counter bug](./find-and-fix-the-log-counter-bug.md)
+- [Build the commit and changelog bot](./build-the-commit-and-changelog-bot.md)
+- [Generate a verified README](./generate-a-verified-README.md)
+- [Build the PR description generator](./build-the-PR-description-generator.md)
+- [Find and fix a flaky test](./find-and-fix-a-flaky-test.md)
+- [Triage a traceback](./triage-a-traceback.md)
+- [Analyze a sales CSV](./analyze-a-sales-CSV.md)
+
+
+
+
+
+
+
+
+
+
 
 
 

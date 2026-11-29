@@ -43,6 +43,29 @@
 - [MCP beyond stdio](./MCP-beyond-stdio.md)
 - [Headless mode and JSON output](./headless-mode-and-json-output.md)
 - [Headless streaming and structured output](./headless-streaming-and-structured-output.md)
+- [Automation review](./automation-review.md)
+- [Equivalent workflows in Claude code and Codex](./equivalent-workflows-in-claude-code-codex.md)
+- [Cost speed and choosing a tool](./cost-speed-and-choosing-a-tool.md)
+- [Repo onboarding with an agent](./repo-onboarding-with-an-agent.md)
+- [Test generation](./test-generation.md)
+- [Bug hunt and fix](./bug-hunt-and-fix.md)
+- [Dependency migration](./dependency-migration.md)
+- [Commit and changelog bot](./commit-and-changelog-bot.md)
+- [Docs from code](./docs-from-code.md)
+- [Flaky test detection](./flaky-test-detection.md)
+- [Log triage](./log-triage.md)
+- [Data analysis](./data-analysis.md)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
