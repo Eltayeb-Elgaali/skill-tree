@@ -1,4 +1,4 @@
-# Analyze a sales CSV
+# Task Analyze a sales CSV
 
 `/root/sales/sales-2026-q2.csv` holds one quarter of sales with the header `date,region,product,units,unit_price`. Revenue per row is `units * unit_price`. Compute with a script (no estimates) and produce:
 

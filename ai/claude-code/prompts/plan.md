@@ -14,3 +14,7 @@ claude -p --permission-mode plan \
 claude -p --permission-mode plan "Plan the change" > plan.md
 claude -p --permission-mode acceptEdits "Implement the plan in plan.md"
  ```
+```bash
+ claude -p --permission-mode plan "How would you add a done flag to this task app? List the files you would change."
+ claude -p --permission-mode acceptEdits "Implement the plan we discussed: ..."
+ ```

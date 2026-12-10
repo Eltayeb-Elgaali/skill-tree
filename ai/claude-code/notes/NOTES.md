@@ -55,6 +55,22 @@
 - [Flaky test detection](./flaky-test-detection.md)
 - [Log triage](./log-triage.md)
 - [Data analysis](./data-analysis.md)
+- [Skills engineering](./skills-engineering.md)
+- [Build and operate a plugin](./build-and-operate-a-plugin.md)
+- [Plugin marketplace](./plugin-marketplace.md)
+- [Build an MCP server](./build-an-mcp-server.md)
+- [GitHub Actions and GitLab CI/CD](./GitHub-Actions-and-GitLab-CI-CD.md)
+- [Ship a multi file feature](./ship-a-multi-file-feature.md)
+- [Parallel audit with subagents](./parallel-audit-with-subagents.md)
+
+
+
+
+
+
+
+
+
 
 
 
